@@ -1,0 +1,16 @@
+{
+  "name": "github-webhook-listener-demo",
+  "version": "0.0.0",
+  "scripts": {},
+  "devDependencies": {
+    "@tsconfig/node22": "22.0.5",
+    "@types/aws-lambda": "8.10.159",
+    "@types/node": "^24.10.1",
+    "prettier": "^3.7.4",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@octokit/webhooks": "^14.2.0",
+    "sst": "3.17.24"
+  }
+}
